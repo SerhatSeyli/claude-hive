@@ -1,0 +1,9 @@
+[
+  {"id": "types", "title": "Shared types",       "files": ["src/types.ts"]},
+  {"id": "db",    "title": "Schema",             "files": ["server/db/"],     "deps": ["types"], "verify": true},
+  {"id": "auth",  "title": "Auth",               "files": ["server/auth/"],   "deps": ["types"], "verify": true},
+  {"id": "ui",    "title": "UI",                 "files": ["web/src/"],       "deps": ["types"]},
+  {"id": "api",   "title": "REST API",           "files": ["server/routes/"], "deps": ["db"],    "verify": true},
+  {"id": "e2e",   "title": "E2E tests",          "files": ["tests/e2e/"],     "deps": ["api", "ui", "auth"]},
+  {"id": "docs",  "title": "Docs",               "files": ["README.md"],      "deps": ["e2e"]}
+]
