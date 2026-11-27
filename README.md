@@ -28,7 +28,12 @@ It's inspired by "swarm" features in agentic IDEs. Hive replaces the chat room t
 
 ## Install
 
-Hive comes in two editions. Download the one you need from the [latest release](../../releases/latest).
+Hive comes in two editions. Download the one you need:
+
+| Edition | Download | Use it in |
+| --- | --- | --- |
+| Claude Code | [**hive-claude-code.zip**](https://github.com/SerhatSeyli/claude-hive/raw/main/download/hive-claude-code.zip) | the `claude` terminal app |
+| Claude app | [**hive-claude-app.zip**](https://github.com/SerhatSeyli/claude-hive/raw/main/download/hive-claude-app.zip) | claude.ai, Claude desktop and mobile |
 
 ### Claude Code (terminal)
 
@@ -165,7 +170,8 @@ skills/
   hive-app/        Claude app edition: SKILL.md, ui/ (published as your Hive page)
 examples/plan.json a sample task graph
 test/smoke.sh      end-to-end test of the CLI
-scripts/package.sh builds dist/hive-claude-code.zip and dist/hive-claude-app.zip
+scripts/package.sh builds the two zips in download/
+download/          ready-to-install zips
 docs/images/       screenshots
 ```
 
@@ -173,7 +179,7 @@ docs/images/       screenshots
 
 ```bash
 bash test/smoke.sh         # 9 checks: graph, locks, checks, escalation, finish
-bash scripts/package.sh    # build both zips into dist/
+bash scripts/package.sh    # rebuild both zips into download/
 node skills/hive/scripts/hive.mjs serve --port 4477   # then open http://localhost:4477/?demo
 ```
 
